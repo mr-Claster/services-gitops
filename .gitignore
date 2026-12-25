@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit ArgoCD repo credentials
+.env
+.env.*
+*.pem
+argocd-repo-secret.yaml
